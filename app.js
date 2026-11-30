@@ -69,3 +69,27 @@ for (let i = 0; i < fruitItems.length; i++){
     fruitItems[i].style.padding = '10px';
     fruitItems[i].style.borderRadius = '5px';
 }
+
+
+// Write your code below:
+const divs = document.getElementsByTagName('div');
+const firstDiv = divs[0];
+
+const h3 = document.createElement('h3');
+const texth3 = document.createTextNode('Buy high quality organic fruits online');
+
+h3.appendChild(texth3);
+
+firstDiv.appendChild(h3);
+h3.style.fontStyle = 'italic';
+
+const secondDiv = divs[1];
+const fruit = document.createElement('p');
+const textfruit = document.createTextNode('Total fruits: 4')
+
+fruit.appendChild(textfruit);
+
+const ul = document.querySelector('.fruits');
+secondDiv.insertBefore(fruit, ul);
+
+fruit.id = 'fruits-total';
